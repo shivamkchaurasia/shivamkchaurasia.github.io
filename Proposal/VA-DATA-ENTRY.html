@@ -27,7 +27,45 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
+<style>
+    .proposal-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 22px;
+      margin: 0 0 28px;
+      background: #fff;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.05);
+    }
+    .proposal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #edf0f2;
+    }
+    .copy-proposal-btn {
+      border: 0;
+      border-radius: 6px;
+      padding: 9px 15px;
+      color: #fff;
+      background: #0563bb;
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    .copy-proposal-btn:hover { background: #044f96; }
+    .copy-proposal-btn:focus-visible {
+      outline: 3px solid rgba(5, 99, 187, .25);
+      outline-offset: 2px;
+    }
+    @media (max-width: 576px) {
+      .proposal-card { padding: 15px; }
+      .proposal-toolbar { align-items: flex-start; }
+    }
+  </style>
  
 </head>
 
@@ -55,8 +93,15 @@
 
         <div class="row">
           <div class="col-lg-12">
-		  
-Hello,
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 1</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">Hello,
 
 <BR><BR>My Name is Anupma Chaurasia, I am a highly experienced Virtual Assistant with over 6 years in data entry and administrative support. My services include efficient data input, data cleansing, report generation, scheduling, email management, document preparation, and more. I have a proven track record of handling complex tasks with accuracy, attention to detail, and confidentiality.
 
@@ -73,10 +118,17 @@ Hello,
 
 I would love the opportunity to discuss how I can assist your business. Please let me know a suitable time to connect.
 <BR><BR>
-Thank you
-<BR><BR>
-Shivam
-<BR><BR>********************************<BR><BR><BR>
+Thank you</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 2</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hello,
 
@@ -93,10 +145,17 @@ Hello,
 
 <BR><BR>Let’s connect to discuss how I can add value to your team and streamline your workflow.
 
-<BR><BR>Best regards,
-<BR><BR>Shivam
+<BR><BR>Best regards</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 3</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hello,
 
@@ -117,14 +176,8 @@ Hello,
 
 <BR><BR>Thank you for considering my proposal. I look forward to connecting soon.
 
-<BR><BR>Best regards,
-<BR><BR>Shivam
-
-<BR><BR>********************************<BR><BR><BR>
-
-
-
-		  
+<BR><BR>Best regards</div>
+            </div>		  
 		   
           </div>
         </div>
@@ -147,6 +200,35 @@ Hello,
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script>
+    async function copyProposal(button) {
+      const proposal = button.closest('.proposal-card').querySelector('.proposal-content');
+      const text = proposal.innerText.trim();
+      const original = button.innerHTML;
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand('copy');
+          textarea.remove();
+          if (!copied) throw new Error('Copy command failed');
+        }
+        button.innerHTML = '<i class="bi bi-check2"></i> Copied!';
+      } catch (error) {
+        button.innerHTML = 'Copy failed';
+      }
+
+      window.setTimeout(() => { button.innerHTML = original; }, 1800);
+    }
+  </script>
 
 </body>
 

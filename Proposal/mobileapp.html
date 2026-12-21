@@ -27,7 +27,45 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
+<style>
+    .proposal-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 22px;
+      margin: 0 0 28px;
+      background: #fff;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.05);
+    }
+    .proposal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #edf0f2;
+    }
+    .copy-proposal-btn {
+      border: 0;
+      border-radius: 6px;
+      padding: 9px 15px;
+      color: #fff;
+      background: #0563bb;
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    .copy-proposal-btn:hover { background: #044f96; }
+    .copy-proposal-btn:focus-visible {
+      outline: 3px solid rgba(5, 99, 187, .25);
+      outline-offset: 2px;
+    }
+    @media (max-width: 576px) {
+      .proposal-card { padding: 15px; }
+      .proposal-toolbar { align-items: flex-start; }
+    }
+  </style>
  
 </head>
 
@@ -55,9 +93,15 @@
 
         <div class="row">
           <div class="col-lg-12">
-		  
 
-Hi,
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 1</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">Hi,
 
 <BR><BR>Hope you are doing well.
 
@@ -86,9 +130,17 @@ Hi,
 
 <BR><BR>So let’s discuss in detail over chat then will make plan to start work on it.
 
-<BR><BR>Thanks.
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>	
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 2</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hello Client,
 
@@ -118,8 +170,17 @@ Hello Client,
 
 
 <BR><BR>THANK YOU
-<BR>Regards	
-<BR><BR>********************************<BR><BR><BR>
+<BR>Regards</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 3</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hi,
 <BR><BR>Hope you are doing well.
@@ -134,8 +195,17 @@ Hi,
 <BR><BR><a href="https://apps.apple.com/in/app/mtstmacrina/id1637872666" target="#">https://apps.apple.com/in/app/mtstmacrina/id1637872666</a>
 <BR><BR>I want to discuss more about this project in order to prepare the final concept.
 <BR><BR>So let’s discuss in detail over chat then will make plan to start work on it.
-<BR><BR>Thanks.
-<BR><BR>********************************<BR><BR><BR>
+<BR><BR>Thanks</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 4</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hi,
 <BR><BR>Hope you are doing well.
@@ -148,9 +218,17 @@ Hi,
 <BR><BR><a href="https://play.google.com/store/apps/details?id=com.thegroceryguys.user" target="#">https://play.google.com/store/apps/details?id=com.thegroceryguys.user</a>
 <BR><BR><a href="https://apps.apple.com/in/app/mtstmacrina/id1637872666" target="#">https://apps.apple.com/in/app/mtstmacrina/id1637872666</a>
 <BR><BR>So let’s discuss in detail over chat then will make a plan to start work on it.
-<BR><BR>Thanks.
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 5</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hey There,
 
@@ -167,10 +245,17 @@ Hey There,
 <BR><BR><a href="https://apps.apple.com/in/app/mtstmacrina/id1637872666" target="#">https://apps.apple.com/in/app/mtstmacrina/id1637872666</a>
 
 <BR><BR>NOTE: Kindly neglect offered price, It will be fixed after our first meeting however it will be the best price. Looking forward for your answer.
-<BR><BR>Thanks
+<BR><BR>Thanks</div>
+            </div>
 
-
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 6</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Dear Client,
 <BR><BR>I have read your project details and I understand that you are looking for an App developer. I am ready to make your app according to your requirements. I am always open to all kinds of suggestions/discussion.
@@ -183,8 +268,17 @@ Dear Client,
 <BR><BR><a href="https://play.google.com/store/apps/details?id=com.thegroceryguys.user" target="#">https://play.google.com/store/apps/details?id=com.thegroceryguys.user</a>
 <BR><BR><a href="https://apps.apple.com/in/app/mtstmacrina/id1637872666" target="#">https://apps.apple.com/in/app/mtstmacrina/id1637872666</a>
 <BR><BR>I hope you give me a chance to work closely to prove my skills and give my best efforts to deliver the work on quality.
-<BR><BR>Thanks
-<BR><BR>********************************<BR><BR><BR>
+<BR><BR>Thanks</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 7</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Dear client,
 <BR><BR>I sincerely read your project proposal and came to the point that you need a mobile app developer for both Android and iOS platforms.
@@ -200,8 +294,17 @@ Dear client,
 <BR><BR>After checking my portfolio I bet you get a clear judgment about my work ability. Please have faith in me and assure you that I will not fail you. 
 <BR><BR>Please contact me via chat or call.
 <BR><BR>Thank you for your time 
-<BR><BR>Thanks
-<BR><BR>********************************<BR><BR><BR>
+<BR><BR>Thanks</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 8</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 
 Dear client,
@@ -218,8 +321,17 @@ Dear client,
 <BR><BR>After checking my portfolio I bet you get a clear judgment about my work ability. Please have faith in me and assure you that I will not fail you. 
 <BR><BR>Please contact me via chat or call.
 <BR><BR>Thank you for your time 
-<BR><BR>Thanks
-<BR><BR>********************************<BR><BR><BR>
+<BR><BR>Thanks</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 9</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Dear client,
 <BR><BR>I am a App developer which are you searching for.
@@ -234,9 +346,17 @@ Dear client,
 <BR><BR>After checking my portfolio I bet you get a clear judgment about my work ability. Please have faith in me and assure you that I will not fail you.
 <BR><BR>Please contact me via chat or call.
 <BR><BR>Thank you for your time
-<BR><BR>Thanks
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 10</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 Dear Client,
 <BR><BR>I hope you are fine. Let's start with a briefing about myself.
 <BR><BR>I am 10+ years' experience with both mobile app and website development. Frontend, backend, full-stack, testing, design, SWIFT, JAVA, Flutter, React Native, and other technologies are my specialities. My experience is on both Android and iOS platforms.
@@ -251,9 +371,17 @@ Dear Client,
 <BR><BR>After viewing my portfolio I guess you got a perfect fit for your project. Aside from my professional experience, I am dedicated to my projects and always complete them on time.
 <BR><BR>I am excited about your project so I am sure that we shall collaborate. Please let me know your positive opinions and connect with me through call/chat.
 <BR><BR>Thanks for your interest and time.
-<BR><BR>Thank you
+<BR><BR>Thank you</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 11</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 Dear Client,
 <BR><BR>reviewed your projects and determined that you require a developer to create a mobile app and a website. Could you please share details of your requirements?
 <BR><BR>I have 10+ years' experience with both mobile app and website development. Frontend, backend, full-stack, testing, design, SWIFT, JAVA, Flutter, React Native, and other technologies are my specialties. My experience is on both Android and iOS platforms.
@@ -266,9 +394,8 @@ Dear Client,
 <BR><BR><a href="https://apps.apple.com/in/app/mtstmacrina/id1637872666" target="#">https://apps.apple.com/in/app/mtstmacrina/id1637872666</a>
 <BR><BR>After viewing my portfolio I guess you got a perfect fit for your project. Aside from my professional experience, I am dedicated to my projects and always complete them on time.
 <BR><BR>We need to plan a meeting because we need to discuss several aspects of this project. Please share your positive feedback and communicate with me via phone/chat.
-<BR><BR>Thanks.
-
-<BR><BR>********************************<BR><BR><BR>
+<BR><BR>Thanks</div>
+            </div>
 
 		   
           </div>
@@ -292,6 +419,35 @@ Dear Client,
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script>
+    async function copyProposal(button) {
+      const proposal = button.closest('.proposal-card').querySelector('.proposal-content');
+      const text = proposal.innerText.trim();
+      const original = button.innerHTML;
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand('copy');
+          textarea.remove();
+          if (!copied) throw new Error('Copy command failed');
+        }
+        button.innerHTML = '<i class="bi bi-check2"></i> Copied!';
+      } catch (error) {
+        button.innerHTML = 'Copy failed';
+      }
+
+      window.setTimeout(() => { button.innerHTML = original; }, 1800);
+    }
+  </script>
 
 </body>
 

@@ -27,7 +27,45 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
+<style>
+    .proposal-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 22px;
+      margin: 0 0 28px;
+      background: #fff;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.05);
+    }
+    .proposal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #edf0f2;
+    }
+    .copy-proposal-btn {
+      border: 0;
+      border-radius: 6px;
+      padding: 9px 15px;
+      color: #fff;
+      background: #0563bb;
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    .copy-proposal-btn:hover { background: #044f96; }
+    .copy-proposal-btn:focus-visible {
+      outline: 3px solid rgba(5, 99, 187, .25);
+      outline-offset: 2px;
+    }
+    @media (max-width: 576px) {
+      .proposal-card { padding: 15px; }
+      .proposal-toolbar { align-items: flex-start; }
+    }
+  </style>
  
 </head>
 
@@ -55,9 +93,15 @@
 
         <div class="row">
           <div class="col-lg-12">
-		  
 
-Hello there,
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 1</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">Hello there,
 
 <BR><BR>***FLUTTER Apps Expert here***
 
@@ -77,9 +121,17 @@ Hello there,
 
 <BR><BR>Waiting for your message in inbox so that we can discuss it in more details and we can start your work immediately
 
-<BR><BR>Thanks
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 2</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hi There,<BR><BR> 
 
@@ -109,10 +161,17 @@ I am an experienced Flutter developer with 10+ years of experience. I know mobil
 
 <BR><BR>I hope you like my proposal feel free to contact me.
 
-<BR><BR>Thank you,
+<BR><BR>Thank you</div>
+            </div>
 
-
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 3</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Dear Client,
 <BR><BR>Hi there, I hope my proposal finds you well. 
@@ -126,9 +185,17 @@ Dear Client,
 <BR><BR><a href="https://apps.apple.com/in/app/id1644071216" target="#">https://apps.apple.com/in/app/id1644071216</a>
 <BR><BR>I am genuinely excited about his opportunity to contribute and build outstanding Flutter applications that meet and exceed your expectations. I assure you that I will provide you quality work in a short time.
 <BR><BR>I am waiting for your message in the inbox so that we can discuss it in more detail and we can start your work immediately. 
-<BR><BR>Thanks.
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 4</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 
 Dear Client,
@@ -152,13 +219,9 @@ Dear Client,
 5. Release<BR>
 
 <BR><BR>I am waiting for your message in the inbox so that we can discuss it in more detail and we can start your work immediately. 
-<BR><BR>Thanks.
-
-<BR><BR>********************************<BR><BR><BR>
-
-
-		  
-		   
+<BR><BR>Thanks</div>
+            </div>
+	   
           </div>
         </div>
       </div>
@@ -180,6 +243,35 @@ Dear Client,
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script>
+    async function copyProposal(button) {
+      const proposal = button.closest('.proposal-card').querySelector('.proposal-content');
+      const text = proposal.innerText.trim();
+      const original = button.innerHTML;
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand('copy');
+          textarea.remove();
+          if (!copied) throw new Error('Copy command failed');
+        }
+        button.innerHTML = '<i class="bi bi-check2"></i> Copied!';
+      } catch (error) {
+        button.innerHTML = 'Copy failed';
+      }
+
+      window.setTimeout(() => { button.innerHTML = original; }, 1800);
+    }
+  </script>
 
 </body>
 

@@ -27,7 +27,45 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
+<style>
+    .proposal-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 22px;
+      margin: 0 0 28px;
+      background: #fff;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.05);
+    }
+    .proposal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #edf0f2;
+    }
+    .copy-proposal-btn {
+      border: 0;
+      border-radius: 6px;
+      padding: 9px 15px;
+      color: #fff;
+      background: #0563bb;
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    .copy-proposal-btn:hover { background: #044f96; }
+    .copy-proposal-btn:focus-visible {
+      outline: 3px solid rgba(5, 99, 187, .25);
+      outline-offset: 2px;
+    }
+    @media (max-width: 576px) {
+      .proposal-card { padding: 15px; }
+      .proposal-toolbar { align-items: flex-start; }
+    }
+  </style>
  
 </head>
 
@@ -55,8 +93,15 @@
 
         <div class="row">
           <div class="col-lg-12">
-		  
-Dear Client,
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 1</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">Dear Client,
 <BR><BR>After reading your project proposal, it is clear to me that you require an Android mobile developer who can create an app that meets your specifications.
 <BR><BR>I'm happy to let you know that I design mobile apps. I've worked on the Play Store platform for 10+ years. Programming languages like Java, React Native, Flutter, PHP, etc., are among those in which I excel. I have a lot of experience designing, programming, and testing mobile applications.  
 <BR><BR>Numerous projects that I completed peek at my portfolio.
@@ -68,10 +113,17 @@ Dear Client,
 
 <BR><BR>I would be delighted to have the opportunity to discuss this proposal in more detail, including the scope of work, timeline, and budget considerations. I am confident that our collaborative efforts will result in a mobile application that enhances your brand's digital presence and delivers an exceptional user experience
 <BR><BR>I appreciate you giving my suggestion some thought. I'm eager to collaborate with you and help your project succeed.
-<BR><BR>Thanks
+<BR><BR>Thanks</div>
+            </div>
 
-
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 2</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Hello there,
 
@@ -92,9 +144,17 @@ Hello there,
 
 <BR><BR>Waiting for your message in inbox so that we can discuss it in more details and we can start your work immediately
 
-<BR><BR>Thanks
+<BR><BR>Thanks</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 3</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 
 Hello Client,
@@ -126,8 +186,17 @@ Hello Client,
 
 
 <BR><BR>THANK YOU
-<BR>Regards
-<BR><BR>********************************<BR><BR><BR>
+</div>
+            </div>
+
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 4</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 Dear Client,
 
@@ -135,7 +204,7 @@ Dear Client,
 
 <BR><BR>I am glad to inform you that am a mobile app developer. I have 10+ years of experience in the Play Store platform. I have strong skills in programming languages such as JAVA, Flutter, React Native, PHP, etc. I have a lot of expertise in creating, testing, and developing mobile applications.
 
-<BR><BR>I have done so many projects take a look at my portfolio<BR><BR>
+<BR><BR>I have done so many projects take a look at my portfolio
 
 <BR><BR>Android app: 
 <BR><BR><a href="https://play.google.com/store/apps/details?id=www.ourshopee.com" target="#">https://play.google.com/store/apps/details?id=www.ourshopee.com</a>
@@ -148,12 +217,17 @@ Dear Client,
 
 <BR><BR>Please feel free to contact me to schedule a meeting at your convenience.
 
-<BR><BR>Thank you
+<BR><BR>Thank you</div>
+            </div>
 
-<BR><BR>********************************<BR><BR><BR>
-
-
-<BR><BR>********************************<BR><BR><BR>
+<div class="proposal-card">
+              <div class="proposal-toolbar">
+                <strong>Proposal 5</strong>
+                <button type="button" class="copy-proposal-btn" onclick="copyProposal(this)">
+                  <i class="bi bi-clipboard"></i> Copy Text
+                </button>
+              </div>
+              <div class="proposal-content">
 
 
 Hello Client,
@@ -187,17 +261,11 @@ Hello Client,
 4. Testing (Make changes/Bug Fixes if required)<BR>
 5. Release<BR>
 
-<BR><BR>I'll wait for your positive response, and it will be a great experience to work with you. I wish that you will be my permanent client. Kindly check this proposal and provide me a chance.
+<BR>I'll wait for your positive response, and it will be a great experience to work with you. I wish that you will be my permanent client. Kindly check this proposal and provide me a chance.
 
 
-<BR><BR>THANK YOU
-<BR>Regards
-<BR><BR>********************************<BR><BR><BR>
-
-
-
-		  
-		   
+<BR><BR>THANK YOU</div>
+            </div>		   
           </div>
         </div>
       </div>
@@ -219,6 +287,35 @@ Hello Client,
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script>
+    async function copyProposal(button) {
+      const proposal = button.closest('.proposal-card').querySelector('.proposal-content');
+      const text = proposal.innerText.trim();
+      const original = button.innerHTML;
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const copied = document.execCommand('copy');
+          textarea.remove();
+          if (!copied) throw new Error('Copy command failed');
+        }
+        button.innerHTML = '<i class="bi bi-check2"></i> Copied!';
+      } catch (error) {
+        button.innerHTML = 'Copy failed';
+      }
+
+      window.setTimeout(() => { button.innerHTML = original; }, 1800);
+    }
+  </script>
 
 </body>
 
